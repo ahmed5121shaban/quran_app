@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "appTitle": "القرآن الكريم",
+  "surahs": "Surahs",
+  "juz": "Juz",
+  "bookmarks": "Bookmarks",
+  "settings": "Settings",
+  "continueReading": "Continue Reading",
+  "lastRead": "Last Read",
+  "noBookmarks": "No bookmarks yet",
+  "searchSurah": "Search surah...",
+  "verseNumber": "Verse {number}",
+  "surahNumber": "Surah {number}",
+  "page": "Page",
+  "loading": "Loading...",
+  "offline": "Offline Mode",
+  "error": "Error",
+  "retry": "Retry",
+  "home": "Home",
+  "readingProgress": "Reading Progress"
+}

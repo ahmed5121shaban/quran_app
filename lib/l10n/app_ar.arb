@@ -1,0 +1,21 @@
+{
+  "@@locale": "ar",
+  "appTitle": "القرآن الكريم",
+  "surahs": "السور",
+  "juz": "الأجزاء",
+  "bookmarks": "الإشارات المرجعية",
+  "settings": "الإعدادات",
+  "continueReading": "تابع القراءة",
+  "lastRead": "آخر قراءة",
+  "noBookmarks": "لا توجد إشارات مرجعية",
+  "searchSurah": "ابحث عن سورة...",
+  "verseNumber": "الآية {number}",
+  "surahNumber": "سورة {number}",
+  "page": "الصفحة",
+  "loading": "جاري التحميل...",
+  "offline": "وضع عدم الاتصال",
+  "error": "خطأ",
+  "retry": "إعادة المحاولة",
+  "home": "الرئيسية",
+  "readingProgress": "تقدم القراءة"
+}
